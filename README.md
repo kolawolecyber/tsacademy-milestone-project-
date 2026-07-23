@@ -17,7 +17,6 @@ https://codepen.io/editor/Xavi-Icon/pen/019f8106-77d9-7863-8637-96de092a7f4c
 ## Technologies Used
 
 - HTML5
-- CSS3
 - CodePen
 - GitHub
 
